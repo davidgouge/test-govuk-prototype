@@ -1,5 +1,5 @@
 {
-  "serviceName": "Service name goes here",
+  "serviceName": "Dave's GOV.UK Prototype",
   "plugins": {
     "govuk-frontend": {
       "rebrand": true
